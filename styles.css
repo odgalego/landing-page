@@ -51,6 +51,7 @@ button {
     font-size: 18px;
     padding: 0.5em 2.5em;
     text-align: center;
+    cursor: pointer;
 }
 
 .header, .links {
@@ -167,7 +168,5 @@ h4 {
     font-size: 16px;
     font-weight: 100;
     text-align: center;
-    color: #E5E7EB;
-
-   
+    color: #E5E7EB;  
 }
