@@ -50,6 +50,7 @@ button {
     font-weight: 800;
     font-size: 18px;
     padding: 0.5em 2.5em;
+    text-align: center;
 }
 
 .header, .links {
@@ -122,4 +123,38 @@ h3 {
     font-weight: 900;
     text-align: right;
     margin-top: 10px;
+}
+
+/* ---------- FOURTH PANEL ---------- */
+
+.pan4 {
+    padding: 50px 100px;
+}
+
+.box {
+    background-color: #3882F6;
+    border-radius: 5px;
+    padding: 20px 100px;
+    color: #F9FAF8;
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+}
+
+h4 {
+    font-size: 22px;
+    font-weight: 900;
+    margin-bottom: 5px;
+}
+
+.left p {
+    font-weight: lighter;
+    font-size: 18px;
+    margin-top: 5px;
+}
+
+.white {
+    border-color:#F9FAF8;
+    border: solid;
+    padding: 0.6em 2.5em;
 }
