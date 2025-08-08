@@ -100,3 +100,26 @@ h2 {
     border: #3882F6 solid 3px;
     border-radius: 10px;
 }
+
+/* ---------- THIRD PANEL ---------- */
+
+.pan3 {
+    background-color: #E5E7EB;
+    padding: 100px;
+}
+
+h3 {
+    font-size: 36px;
+    font-weight:lighter;
+    font-style: italic;
+    color: #1F2937;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.pan3 p {
+    font-size: 24px;
+    font-weight: 900;
+    text-align: right;
+    margin-top: 10px;
+}
