@@ -1,4 +1,7 @@
-body {
+/* ---------- GENERAL ---------- */
+
+body
+{
     font-family: Roboto, Arial, sans-serif;
 }
 
@@ -13,6 +16,7 @@ a {
     color: #E5E7EB;
 }
 
+/* ---------- FIRST PANEL ---------- */
 .pan1 {
     background-color: #1F2937;
     padding-top: 20px;
@@ -64,4 +68,35 @@ button {
 
 .htext {
     margin-right: 40px;
+}
+
+/* ---------- SECOND PANEL ---------- */
+
+.pan2 {
+    background-color: white;
+    text-align: center;
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-bottom: 30px;
+}
+
+h2 {
+    font-size: 36px;
+    font-weight: 900;
+    color: #1F2937;
+}
+
+.imgcontainer {
+    display: flex;
+    justify-content: center;
+}
+
+.imgcontainer div {
+    width: 150px;
+    margin: 0 25px;
+}
+
+.imginfo {
+    border: #3882F6 solid 3px;
+    border-radius: 10px;
 }
